@@ -1,5 +1,5 @@
 ## Header
 
-## Body
+## About page
 
 ## Footer
